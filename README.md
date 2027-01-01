@@ -52,6 +52,7 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 - [Mic Switch for Ulanzi Deck](https://github.com/KlausBrazil/ulanzi-mic-switch)
 - [Now Playing for Ulanzi Deck](https://github.com/KlausBrazil/ulanzi-now-playing)
 - [Recent Steam Games for Ulanzi Deck](https://github.com/KlausBrazil/ulanzi-steam-recent-games)
+- [Claude Code Status for Ulanzi Deck](https://github.com/KlausBrazil/ulanzi-claude-code-status)
 
 ## License
 
