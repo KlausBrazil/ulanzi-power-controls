@@ -1,0 +1,27 @@
+{
+  "Name": "Controles de energia",
+  "Description": "Suspenda, bloqueie, reinicie ou desligue o Windows pelo deck, com proteção contra toques acidentais.",
+  "Actions": [
+    {
+      "Name": "Suspender",
+      "Tooltip": "Segure para suspender o PC"
+    },
+    {
+      "Name": "Bloquear",
+      "Tooltip": "Toque para bloquear o PC"
+    },
+    {
+      "Name": "Reiniciar",
+      "Tooltip": "Segure e aguarde 5 segundos. Aperte de novo para cancelar"
+    },
+    {
+      "Name": "Desligar",
+      "Tooltip": "Segure e aguarde 5 segundos. Aperte de novo para cancelar"
+    }
+  ],
+  "Localization": {
+    "hold-time": "Tempo de segurar",
+    "help-hold": "Segure a tecla para confirmar. Reiniciar e desligar esperam 5 segundos; aperte a tecla durante a contagem para cancelar.",
+    "help-lock": "Bloqueia o PC com um toque."
+  }
+}

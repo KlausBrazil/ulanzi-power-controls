@@ -1,0 +1,11 @@
+{
+  "name": "ulanzi-power-controls",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "author": "Luis Gustavo (Klaus The Jackal)",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

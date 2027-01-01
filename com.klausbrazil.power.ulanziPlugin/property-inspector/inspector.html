@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Power Controls</title>
+  <link rel="stylesheet" href="../libs/css/udpi.css">
+</head>
+
+<body>
+  <div class="udpi-wrapper">
+    <div id="hold-settings">
+      <div class="udpi-item">
+        <div class="udpi-item-label" data-localize="hold-time">Hold time</div>
+        <select class="udpi-item-value" id="hold">
+          <option value="500">0.5 s</option>
+          <option value="1000">1 s</option>
+          <option value="1500">1.5 s</option>
+          <option value="2000">2 s</option>
+          <option value="3000">3 s</option>
+        </select>
+      </div>
+      <p class="tip info" data-localize="help-hold">Hold the key to confirm. Restart and shut down wait 5 seconds; press the key during the countdown to cancel.</p>
+    </div>
+    <p class="tip info" id="lock-help" data-localize="help-lock">Locks the PC with a single tap.</p>
+  </div>
+
+  <script src="../libs/js/constants.js"></script>
+  <script src="../libs/js/eventEmitter.js"></script>
+  <script src="../libs/js/timers.js"></script>
+  <script src="../libs/js/utils.js"></script>
+  <script src="../libs/js/ulanziApi.js"></script>
+  <script src="inspector.js"></script>
+</body>
+
+</html>

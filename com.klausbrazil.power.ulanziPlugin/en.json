@@ -1,0 +1,27 @@
+{
+  "Name": "Power Controls",
+  "Description": "Sleep, lock, restart or shut down Windows from your deck, with protection against accidental presses.",
+  "Actions": [
+    {
+      "Name": "Sleep",
+      "Tooltip": "Hold to put the PC to sleep"
+    },
+    {
+      "Name": "Lock",
+      "Tooltip": "Tap to lock the PC"
+    },
+    {
+      "Name": "Restart",
+      "Tooltip": "Hold, then wait 5 seconds. Press again to cancel"
+    },
+    {
+      "Name": "Shut down",
+      "Tooltip": "Hold, then wait 5 seconds. Press again to cancel"
+    }
+  ],
+  "Localization": {
+    "hold-time": "Hold time",
+    "help-hold": "Hold the key to confirm. Restart and shut down wait 5 seconds; press the key during the countdown to cancel.",
+    "help-lock": "Locks the PC with a single tap."
+  }
+}

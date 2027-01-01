@@ -1,0 +1,93 @@
+{
+  "Version": "1.0.0",
+  "Author": "Luis Gustavo (Klaus The Jackal)",
+  "Name": "Power Controls",
+  "Description": "Sleep, lock, restart or shut down Windows from your deck, with protection against accidental presses.",
+  "Icon": "assets/icon.png",
+  "UUID": "com.klausbrazil.ulanzideck.power",
+  "Category": "Power Controls",
+  "CategoryIcon": "assets/icon.png",
+  "CodePath": "plugin/app.js",
+  "Type": "JavaScript",
+  "PrivateAPI": true,
+  "SupportedInMultiActions": false,
+  "Actions": [
+    {
+      "Name": "Sleep",
+      "Tooltip": "Hold to put the PC to sleep",
+      "Icon": "assets/icon.png",
+      "UUID": "com.klausbrazil.ulanzideck.power.sleep",
+      "PropertyInspectorPath": "property-inspector/inspector.html",
+      "Controllers": [
+        "Keypad"
+      ],
+      "state": 0,
+      "States": [
+        {
+          "Image": "assets/sleep.png"
+        }
+      ],
+      "SupportedInMultiActions": false
+    },
+    {
+      "Name": "Lock",
+      "Tooltip": "Tap to lock the PC",
+      "Icon": "assets/icon-lock.png",
+      "UUID": "com.klausbrazil.ulanzideck.power.lock",
+      "PropertyInspectorPath": "property-inspector/inspector.html",
+      "Controllers": [
+        "Keypad"
+      ],
+      "state": 0,
+      "States": [
+        {
+          "Image": "assets/lock.png"
+        }
+      ],
+      "SupportedInMultiActions": false
+    },
+    {
+      "Name": "Restart",
+      "Tooltip": "Hold, then wait 5 seconds. Press again to cancel",
+      "Icon": "assets/icon-restart.png",
+      "UUID": "com.klausbrazil.ulanzideck.power.restart",
+      "PropertyInspectorPath": "property-inspector/inspector.html",
+      "Controllers": [
+        "Keypad"
+      ],
+      "state": 0,
+      "States": [
+        {
+          "Image": "assets/restart.png"
+        }
+      ],
+      "SupportedInMultiActions": false
+    },
+    {
+      "Name": "Shut down",
+      "Tooltip": "Hold, then wait 5 seconds. Press again to cancel",
+      "Icon": "assets/icon-shutdown.png",
+      "UUID": "com.klausbrazil.ulanzideck.power.shutdown",
+      "PropertyInspectorPath": "property-inspector/inspector.html",
+      "Controllers": [
+        "Keypad"
+      ],
+      "state": 0,
+      "States": [
+        {
+          "Image": "assets/shutdown.png"
+        }
+      ],
+      "SupportedInMultiActions": false
+    }
+  ],
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Software": {
+    "MinimumVersion": "5.0"
+  }
+}
