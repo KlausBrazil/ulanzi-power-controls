@@ -53,6 +53,7 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 - [Now Playing for Ulanzi Deck](https://github.com/KlausBrazil/ulanzi-now-playing)
 - [Recent Steam Games for Ulanzi Deck](https://github.com/KlausBrazil/ulanzi-steam-recent-games)
 - [Claude Code Status for Ulanzi Deck](https://github.com/KlausBrazil/ulanzi-claude-code-status)
+- [Antigravity Status for Ulanzi Deck](https://github.com/KlausBrazil/ulanzi-antigravity-status)
 
 ## License
 
